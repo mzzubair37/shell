@@ -50,7 +50,6 @@ rm processed/user_logs/*ipaddr*.log
 ls processed/server_logs/ > inventory.txt
 ls processed/user_logs/ >> inventory.txt
 ls processed/event_logs/ >> inventory.txt 
-
 ###########################################
 
 echo "Project setup is complete!"
