@@ -45,8 +45,7 @@ cp ../raw/*server*.log server_logs/
 cp ../raw/*user*.log user_logs/
 cp ../raw/*event*.log event_logs/
 # 7. For user privacy, remove all files containing IP addresses (files with "ipaddr" in the filename) from ./data/raw and ./data/processed/user_logs
-rm raw/*ipaddr*.log
-rm processed/user_logs/*ipaddr*.log
+rm -f ./data/raw/*ipaddr ./data/processed/user_logs/*ipaddr
 # 8. Create a file named ./data/inventory.txt that lists all the files in the subfolders of ./data/processed
 ls processed/server_logs/ > inventory.txt
 ls processed/user_logs/ >> inventory.txt
